@@ -1,6 +1,6 @@
 <div align="center"
  
-- ALWAYS by the leaf pile in the hoyo area by myself or with a friend  -
+- ALWAYS by the leaf pile in the hoyo area by myself or with a friend  
 - i usually don’t interact first sorry:( !
   
 - my jobros [@mak](https://github.com/maktorian) 
