@@ -2,7 +2,7 @@
  
 - ALWAYS by rocks,bushes, or leaf piles 
 - getting back into my younger
-  self’s interests sorry:( !
+  self’s interests sorry :( !
   
 - my jobros [@mak](https://github.com/maktorian) 
 [@beo](https://github.com/beoblooms) [@eden](https://github.com/noIongerhuman) 
