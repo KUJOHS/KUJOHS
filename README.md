@@ -1,4 +1,4 @@
-[![IMG-7379.png](https://i.postimg.cc/HWc8kSrB/IMG-7379.png)](https://postimg.cc/XXWY2kcC)
+[![Untitled2-20261208084412.png](https://i.postimg.cc/Prpwxdqq/Untitled2-20261208084412.png)](https://postimg.cc/qzrRDVyf)
 - ALWAYS by rocks,bushes, or leaf piles 
 - getting back into my younger
   self’s interests sorry :( !
