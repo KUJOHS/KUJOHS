@@ -13,6 +13,7 @@
 
 <details>
     <summary> kaylee’s nominations:</summary>
+  
  [@pt-medals](https://github.com/pt-medals) 
  [@pt-hall-of-media](https://github.com/pt-hall-of-media)
 & [@PT-FANtastic-Hall](https://github.com/PT-FANtastic-Hall) 
