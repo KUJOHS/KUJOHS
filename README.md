@@ -1,5 +1,4 @@
-<div align="center"
- 
+![image](https://files.catbox.moe/9ulcwz.png)
 - ALWAYS by rocks,bushes, or leaf piles 
 - getting back into my younger
   self’s interests sorry :( !
@@ -10,10 +9,10 @@
  
 
 ![Profile Views](https://komarev.com/ghpvc/?username=RAB-IES&style=flat-square)
-  ![Image](https://files.catbox.moe/wuxlso.png)
 
 
 
-wowwee  yay thank you [@pt-medals](https://github.com/pt-medals) ![image](https://files.catbox.moe/ii53v7.jpeg)
- [@pt-hall-of-media](https://github.com/pt-hall-of-media) ![image](https://files.catbox.moe/cgytij.jpeg)
-& [@PT-FANtastic-Hall](https://github.com/PT-FANtastic-Hall) ![image](https://files.catbox.moe/js5hsi.jpeg)
+
+ [@pt-medals](https://github.com/pt-medals) 
+ [@pt-hall-of-media](https://github.com/pt-hall-of-media)
+& [@PT-FANtastic-Hall](https://github.com/PT-FANtastic-Hall) 
