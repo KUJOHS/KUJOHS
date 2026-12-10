@@ -1,7 +1,6 @@
 [![Untitled2-20261208084412.png](https://i.postimg.cc/Prpwxdqq/Untitled2-20261208084412.png)](https://postimg.cc/qzrRDVyf)
 - ALWAYS by rocks,bushes, or leaf piles 
-- getting back into my younger
-  self’s interests sorry :( !
+- #bringbackkinning
   
 - my jobros [@mak](https://github.com/maktorian) 
 [@beo](https://github.com/beoblooms) [@eden](https://github.com/noIongerhuman) 
