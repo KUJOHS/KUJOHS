@@ -1,5 +1,5 @@
 [![Untitled2-20261208084412.png](https://i.postimg.cc/Prpwxdqq/Untitled2-20261208084412.png)](https://postimg.cc/qzrRDVyf)
-- ALWAYS by rocks,bushes, or leaf piles 
+- ALWAYS by myself or with friends 
 - Karera and hato my  favorite part 8 side characters 
 
 - my jobros [@mak](https://github.com/maktorian) 
