@@ -1,7 +1,9 @@
 [![Untitled2-20261208084412.png](https://i.postimg.cc/Prpwxdqq/Untitled2-20261208084412.png)](https://postimg.cc/qzrRDVyf)
 - ALWAYS by myself or with friends 
-- pt’s Jolyne cujoh,Rangiku matsumoto,sandrone,and floyd leech 𓈒ㅤׂㅤ𓇼 ࣪ 𓈒ㅤׂㅤ⭒
+- pt’s Jolyne cujoh,Rangiku matsumoto,sandrone,and floyd leech
+- 𓈒ㅤׂㅤ𓇼 ࣪ 𓈒ㅤׂㅤ⭒
 𓆡 ⭒ㅤ𓈒ㅤׂ 🫧
+-c+h is okay even if not in name
 - my jobros [@mak](https://github.com/maktorian) 
 [@beo](https://github.com/beoblooms) [@eden](https://github.com/noIongerhuman) 
 [@gamii](https://github.com/gardenersguilt) [@ezra](https://github.com/homoemo-com)
