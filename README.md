@@ -1,5 +1,5 @@
 [![Untitled2-20261208084412.png](https://i.postimg.cc/Prpwxdqq/Untitled2-20261208084412.png)](https://postimg.cc/qzrRDVyf)
-- ALWAYS by myself or with friends 
+- ALWAYS by myself or with friends ( a lot of times i enjoy sitting by myself)
 - pt’s Jolyne cujoh,Rangiku matsumoto,sandrone,and floyd leech
 - 𓈒ㅤׂㅤ𓇼 ࣪ 𓈒ㅤׂㅤ⭒
 𓆡 ⭒ㅤ𓈒ㅤׂ 🫧
